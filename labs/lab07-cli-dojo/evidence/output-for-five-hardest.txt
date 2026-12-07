@@ -1,0 +1,113 @@
+=== 7: count dll files in System32 === 
+3441
+=== 14: PID 584 to program name === 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+svchost.exe                    584 Services                   0     17,348 K
+=== 15: start and end Notepad === 
+SUCCESS: The process "Notepad.exe" with PID 5844 has been terminated.
+=== 17: files in Windows\Logs changed in last 7 days === 
+
+"CBS"
+"MeasuredBoot"
+"MoSetup"
+"SIH"
+"StorGroupPolicy.log"
+"waasmedic"
+"WindowsUpdate"
+"CBS.log"
+"CbsPersist_20261207101023.log"
+"dism.log"
+"ActionList.xml"
+"UpdateAgent.log"
+"service.0.etl"
+"SIH.20261207.160628.543.1.etl"
+"waasmedic.20261207_100555_165.etl"
+"waasmedic.20261207_101023_695.etl"
+"waasmedic.20261207_101315_241.etl"
+"waasmedic.20261207_101444_576.etl"
+"waasmedic.20261207_101839_005.etl"
+"waasmedic.20261207_102105_427.etl"
+"waasmedic.20261207_102235_268.etl"
+"waasmedic.20261207_102424_777.etl"
+"waasmedic.20261207_102755_262.etl"
+"waasmedic.20261207_103739_690.etl"
+"waasmedic.20261207_103841_764.etl"
+"waasmedic.20261207_104703_357.etl"
+"WindowsUpdate.20261207.160630.596.1.etl"
+"WindowsUpdate.20261207.160630.596.10.etl"
+"WindowsUpdate.20261207.160630.596.11.etl"
+"WindowsUpdate.20261207.160630.596.2.etl"
+"WindowsUpdate.20261207.160630.596.3.etl"
+"WindowsUpdate.20261207.160630.596.4.etl"
+"WindowsUpdate.20261207.160630.596.5.etl"
+"WindowsUpdate.20261207.160630.596.6.etl"
+"WindowsUpdate.20261207.160630.596.7.etl"
+"WindowsUpdate.20261207.160630.596.8.etl"
+"WindowsUpdate.20261207.160630.596.9.etl"
+=== 19: robocopy mirror skipping txt === 
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Monday, December 7, 2026 4:50:35 PM
+   Source : C:\dojo\
+     Dest : C:\dojo-copy\
+
+    Files : *.*
+	    
+Exc Files : *.txt
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+	                   1	C:\dojo\
+	                   0	C:\dojo\a\
+	                   0	C:\dojo\a\b\
+	                   0	C:\dojo\a\b\c\
+	                   1	C:\dojo\evidence\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         5         0         5         0         0         0
+   Files :         2         0         2         0         0         0
+   Bytes :     1.6 k         0     1.6 k         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Monday, December 7, 2026 4:50:35 PM
+
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : Monday, December 7, 2026 4:50:35 PM
+   Source : C:\dojo\
+     Dest : C:\dojo-copy\
+
+    Files : *.*
+	    
+Exc Files : *.txt
+	    
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+	                   1	C:\dojo\
+	                   0	C:\dojo\a\
+	                   0	C:\dojo\a\b\
+	                   0	C:\dojo\a\b\c\
+	                   1	C:\dojo\evidence\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         5         0         5         0         0         0
+   Files :         2         0         2         0         0         0
+   Bytes :     1.6 k         0     1.6 k         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Monday, December 7, 2026 4:50:35 PM
+
