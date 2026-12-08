@@ -78,36 +78,3 @@ Exc Files : *.txt
    Bytes :     1.6 k         0     1.6 k         0         0         0
    Times :   0:00:00   0:00:00                       0:00:00   0:00:00
    Ended : Monday, December 7, 2026 4:50:35 PM
-
-
--------------------------------------------------------------------------------
-   ROBOCOPY     ::     Robust File Copy for Windows                              
--------------------------------------------------------------------------------
-
-  Started : Monday, December 7, 2026 4:50:35 PM
-   Source : C:\dojo\
-     Dest : C:\dojo-copy\
-
-    Files : *.*
-	    
-Exc Files : *.txt
-	    
-  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30 
-
-------------------------------------------------------------------------------
-
-	                   1	C:\dojo\
-	                   0	C:\dojo\a\
-	                   0	C:\dojo\a\b\
-	                   0	C:\dojo\a\b\c\
-	                   1	C:\dojo\evidence\
-
-------------------------------------------------------------------------------
-
-               Total    Copied   Skipped  Mismatch    FAILED    Extras
-    Dirs :         5         0         5         0         0         0
-   Files :         2         0         2         0         0         0
-   Bytes :     1.6 k         0     1.6 k         0         0         0
-   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
-   Ended : Monday, December 7, 2026 4:50:35 PM
-
