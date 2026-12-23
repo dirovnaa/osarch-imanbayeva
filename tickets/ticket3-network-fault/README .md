@@ -1,7 +1,11 @@
 # Ticket 3 — The intern cannot see the shared folder
 
-Pair: Imanbayeva Daiana (group 5) and [PARTNER NAME]
-Who did which machine: Windows — [NAME]; Ubuntu — [NAME]
+## Team and roles
+| Name | Group | Role |
+|---|---|---|
+| Imanbayeva Daiana | 5 | [what you did, e.g. ran the Ubuntu VM and wrote its transcript] |
+| Tamerlan Isayev | 5 | [e.g. ran the Windows VM and wrote its transcript] |
+| Asanaly Yernazarov | 5 | [e.g. wrote README and explanation.md, collected evidence files] |
 
 ## 1. What was asked
 > “The intern cannot open the shared folder and says the internet is broken. I checked on my machine and everything is fine. Both new computers have the problem. It was working on Friday. Please fix today, we have reporting.” — Madina S. (Accounts)
