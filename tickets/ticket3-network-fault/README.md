@@ -3,9 +3,9 @@
 ## Team and roles
 | Name | Group | Role |
 |---|---|---|
-| Imanbayeva Daiana | 5 | Ran both VMs (Windows and Ubuntu), typed all commands, saved the evidence files |
-| Tamerlan Isayev | 5 | [WRITE YOUR REAL ROLE HERE] |
-| Asanaly Yernazarov | 5 | [WRITE YOUR REAL ROLE HERE] |
+| Imanbayeva Daiana | 5 | ran the Ubuntu VM and wrote its transcript |
+| Tamerlan Isayev | 5 | ran the Windows VM and wrote its transcript|
+| Asanaly Yernazarov | 5 | wrote README and explanation.md, collected evidence files |
 
 All three of us can explain every row of both transcripts.
 
